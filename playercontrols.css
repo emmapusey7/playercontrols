@@ -1,0 +1,17 @@
+.playlist-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: lightgray;
+    position: absolute;
+    height: 50%;
+    width: 99%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+.playplay {
+    position: relative;
+}
